@@ -73,3 +73,30 @@ th {
     font-weight: bold;
     color: #2563eb;
 }
+
+/* Responsive design for mobile screens */
+
+@media (max-width: 600px) {
+
+    body {
+        margin: 15px;
+    }
+
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+
+    form {
+        width: auto;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+
+}
+
